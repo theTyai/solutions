@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "OFFICE",
+  "contest": "PRACTICE",
+  "slug": "chef-in-his-office",
+  "title": "Chef in his Office",
+  "url": "https://www.codechef.com/problems/OFFICE",
+  "rating": 532,
+  "topics": [
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1217022630,
+    "solvedAt": "2025-12-10T12:51:26Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1217022630,
+      "solvedAt": "2025-12-10T12:51:00Z"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SUBSCRIBE_",
+  "contest": "PRACTICE",
+  "slug": "subscriptions",
+  "title": "Subscriptions",
+  "url": "https://www.codechef.com/problems/SUBSCRIBE_",
+  "rating": 504,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1217008502,
+    "solvedAt": "2025-12-10T12:14:49Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1217008502,
+      "solvedAt": "2025-12-10T12:14:00Z"
+    }
+  ]
+}

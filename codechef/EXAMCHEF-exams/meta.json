@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EXAMCHEF",
+  "contest": "PRACTICE",
+  "slug": "exams",
+  "title": "Exams",
+  "url": "https://www.codechef.com/problems/EXAMCHEF",
+  "rating": 519,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1217017516,
+    "solvedAt": "2025-12-10T12:36:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.02 s",
+    "runtimeMs": 20,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1217017516,
+      "solvedAt": "2025-12-10T12:36:00Z"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "cses",
+  "problem": "1083",
+  "slug": "missing-number",
+  "title": "Missing Number",
+  "url": "https://cses.fi/problemset/task/1083",
+  "rating": null,
+  "topics": [
+    {
+      "name": "Introductory Problems",
+      "slug": "introductory-problems"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 15573451,
+    "solvedAt": "2025-12-12T13:48:06Z",
+    "lang": "cpp",
+    "langName": "C++ (C++20)",
+    "runtime": "0.08 s",
+    "runtimeMs": 80,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 15573451,
+      "solvedAt": "2025-12-12T13:48:06Z"
+    }
+  ]
+}

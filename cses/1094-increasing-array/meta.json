@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "cses",
+  "problem": "1094",
+  "slug": "increasing-array",
+  "title": "Increasing Array",
+  "url": "https://cses.fi/problemset/task/1094",
+  "rating": null,
+  "topics": [
+    {
+      "name": "Introductory Problems",
+      "slug": "introductory-problems"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 15577003,
+    "solvedAt": "2025-12-12T16:05:59Z",
+    "lang": "cpp",
+    "langName": "C++ (C++20)",
+    "runtime": "0.09 s",
+    "runtimeMs": 90,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 15577003,
+      "solvedAt": "2025-12-12T16:05:59Z"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "cses",
+  "problem": "1069",
+  "slug": "repetitions",
+  "title": "Repetitions",
+  "url": "https://cses.fi/problemset/task/1069",
+  "rating": null,
+  "topics": [
+    {
+      "name": "Introductory Problems",
+      "slug": "introductory-problems"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 15574873,
+    "solvedAt": "2025-12-12T14:49:55Z",
+    "lang": "cpp",
+    "langName": "C++ (C++20)",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 15574873,
+      "solvedAt": "2025-12-12T14:49:55Z"
+    }
+  ]
+}

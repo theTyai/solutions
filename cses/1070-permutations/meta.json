@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "cses",
+  "problem": "1070",
+  "slug": "permutations",
+  "title": "Permutations",
+  "url": "https://cses.fi/problemset/task/1070",
+  "rating": null,
+  "topics": [
+    {
+      "name": "Introductory Problems",
+      "slug": "introductory-problems"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 15579170,
+    "solvedAt": "2025-12-12T17:20:45Z",
+    "lang": "cpp",
+    "langName": "C++ (C++20)",
+    "runtime": "0.13 s",
+    "runtimeMs": 130,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 15579170,
+      "solvedAt": "2025-12-12T17:20:45Z"
+    }
+  ]
+}

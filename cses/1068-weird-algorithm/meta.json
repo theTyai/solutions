@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "cses",
+  "problem": "1068",
+  "slug": "weird-algorithm",
+  "title": "Weird Algorithm",
+  "url": "https://cses.fi/problemset/task/1068",
+  "rating": null,
+  "topics": [
+    {
+      "name": "Introductory Problems",
+      "slug": "introductory-problems"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 15573160,
+    "solvedAt": "2025-12-12T13:35:56Z",
+    "lang": "cpp",
+    "langName": "C++ (C++20)",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 15573160,
+      "solvedAt": "2025-12-12T13:35:56Z"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CREDCOINS",
+  "contest": "PRACTICE",
+  "slug": "cred-coins",
+  "title": "CRED Coins",
+  "url": "https://www.codechef.com/problems/CREDCOINS",
+  "rating": 539,
+  "topics": [
+    {
+      "name": "Integer Division",
+      "slug": "integer-division"
+    },
+    {
+      "name": "Arithmetic",
+      "slug": "arithmetic"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1219888429,
+    "solvedAt": "2025-12-19T18:41:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1219888429,
+      "solvedAt": "2025-12-19T18:41:00Z"
+    }
+  ]
+}

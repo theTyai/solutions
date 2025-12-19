@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "AMR15A",
+  "contest": "PRACTICE",
+  "slug": "mahasena",
+  "title": "Mahasena",
+  "url": "https://www.codechef.com/problems/AMR15A",
+  "rating": 720,
+  "topics": [
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1217025367,
+    "solvedAt": "2025-12-10T12:58:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1217025367,
+      "solvedAt": "2025-12-10T12:58:00Z"
+    }
+  ]
+}

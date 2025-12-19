@@ -1,0 +1,16 @@
+#include <bits/stdc++.h>
+using namespace std;
+#define ll long long
+ll gcd(ll a, ll b) {if(b==0) {return a;} return gcd(b, a%b);}
+
+int main() {
+  int t;
+  cin>>t;
+  while(t--)
+  {
+    int b1,b2,b3;
+    cin>>b1>>b2>>b3;
+    if((b1==0&&b2==0)||(b2==0&&b3==0)||(b1==0&&b3==0)) cout<<"Water filling time"<<endl;
+    else cout<<"Not now"<<endl;
+  }
+}

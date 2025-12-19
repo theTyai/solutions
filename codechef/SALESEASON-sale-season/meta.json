@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SALESEASON",
+  "contest": "PRACTICE",
+  "slug": "sale-season",
+  "title": "Sale Season",
+  "url": "https://www.codechef.com/problems/SALESEASON",
+  "rating": 541,
+  "topics": [
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1219891570,
+    "solvedAt": "2025-12-19T19:07:49Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1219891570,
+      "solvedAt": "2025-12-19T19:07:00Z"
+    }
+  ]
+}

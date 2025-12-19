@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MINPIZZA",
+  "contest": "PRACTICE",
+  "slug": "minimum-pizzas",
+  "title": "Minimum Pizzas",
+  "url": "https://www.codechef.com/problems/MINPIZZA",
+  "rating": 546,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1219891828,
+    "solvedAt": "2025-12-19T19:10:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1219891828,
+      "solvedAt": "2025-12-19T19:10:00Z"
+    }
+  ]
+}

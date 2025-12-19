@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "WATERFILLING",
+  "contest": "PRACTICE",
+  "slug": "water-filling",
+  "title": "Water Filling",
+  "url": "https://www.codechef.com/problems/WATERFILLING",
+  "rating": 541,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1219891145,
+    "solvedAt": "2025-12-19T19:03:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.3M",
+    "memoryBytes": 3460301
+  },
+  "solves": [
+    {
+      "id": 1219891145,
+      "solvedAt": "2025-12-19T19:03:00Z"
+    }
+  ]
+}

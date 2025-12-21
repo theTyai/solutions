@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "703457",
+  "slug": "min-and-max-in-array",
+  "title": "Min and Max in Array",
+  "url": "https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1",
+  "rating": null,
+  "difficulty": "Basic",
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1761684321457,
+    "solvedAt": "2025-10-28T20:45:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1761684321457,
+      "solvedAt": "2025-10-28T20:45:21Z"
+    }
+  ]
+}

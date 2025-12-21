@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "701747",
+  "slug": "kth-smallest",
+  "title": "Kth Smallest",
+  "url": "https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1",
+  "rating": null,
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Searching",
+      "slug": "searching"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1761684391747,
+    "solvedAt": "2025-10-28T20:46:31Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1761684391747,
+      "solvedAt": "2025-10-28T20:46:31Z"
+    }
+  ]
+}

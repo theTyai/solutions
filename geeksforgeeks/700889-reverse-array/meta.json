@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "700889",
+  "slug": "reverse-array",
+  "title": "Reverse Array",
+  "url": "https://www.geeksforgeeks.org/problems/reverse-an-array/1",
+  "rating": null,
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1761684214889,
+    "solvedAt": "2025-10-28T20:43:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1761684214889,
+      "solvedAt": "2025-10-28T20:43:34Z"
+    }
+  ]
+}

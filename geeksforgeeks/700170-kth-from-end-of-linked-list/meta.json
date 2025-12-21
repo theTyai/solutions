@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "700170",
+  "slug": "kth-from-end-of-linked-list",
+  "title": "Kth from End of Linked List",
+  "url": "https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1",
+  "rating": null,
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1759399700170,
+    "solvedAt": "2025-10-02T10:08:20Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1759399700170,
+      "solvedAt": "2025-10-02T10:08:20Z"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "703905",
+  "slug": "sum-of-digits",
+  "title": "Sum Of Digits",
+  "url": "https://www.geeksforgeeks.org/problems/sum-of-digits1742/1",
+  "rating": null,
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1766327023905,
+    "solvedAt": "2025-12-21T14:23:43Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1766327023905,
+      "solvedAt": "2025-12-21T14:23:43Z"
+    }
+  ]
+}

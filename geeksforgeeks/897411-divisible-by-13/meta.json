@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "897411",
+  "slug": "divisible-by-13",
+  "title": "Divisible by 13",
+  "url": "https://www.geeksforgeeks.org/problems/divisible-by-13/1",
+  "rating": null,
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1766864890411,
+    "solvedAt": "2025-12-27T19:48:10Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1766864890411,
+      "solvedAt": "2025-12-27T19:48:10Z"
+    }
+  ]
+}

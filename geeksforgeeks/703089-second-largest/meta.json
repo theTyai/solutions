@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "703089",
+  "slug": "second-largest",
+  "title": "Second Largest",
+  "url": "https://www.geeksforgeeks.org/problems/second-largest3735/1",
+  "rating": null,
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Searching",
+      "slug": "searching"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1774936372089,
+    "solvedAt": "2026-03-31T05:52:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1774936372089,
+      "solvedAt": "2026-03-31T05:52:52Z"
+    }
+  ]
+}

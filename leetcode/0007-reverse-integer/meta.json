@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 7,
+  "slug": "reverse-integer",
+  "title": "Reverse Integer",
+  "url": "https://leetcode.com/problems/reverse-integer/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 32.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2002805139,
+    "solvedAt": "2026-05-14T08:27:32Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.7 MB",
+    "memoryBytes": 8740000,
+    "memoryBeats": 6.59
+  },
+  "solves": [
+    {
+      "id": 1964872452,
+      "solvedAt": "2026-03-31T13:23:23Z"
+    },
+    {
+      "id": 2002797713,
+      "solvedAt": "2026-05-14T08:16:01Z"
+    },
+    {
+      "id": 2002800679,
+      "solvedAt": "2026-05-14T08:20:34Z"
+    },
+    {
+      "id": 2002805139,
+      "solvedAt": "2026-05-14T08:27:31Z"
+    }
+  ]
+}

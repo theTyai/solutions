@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 283,
+  "slug": "move-zeroes",
+  "title": "Move Zeroes",
+  "url": "https://leetcode.com/problems/move-zeroes/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 64.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2003816742,
+    "solvedAt": "2026-05-15T13:19:10Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "23.7 MB",
+    "memoryBytes": 23732000,
+    "memoryBeats": 63.94
+  },
+  "solves": [
+    {
+      "id": 1967219179,
+      "solvedAt": "2026-04-02T21:52:53Z"
+    },
+    {
+      "id": 1967219967,
+      "solvedAt": "2026-04-02T21:55:15Z"
+    },
+    {
+      "id": 2003816742,
+      "solvedAt": "2026-05-15T13:19:10Z"
+    }
+  ]
+}

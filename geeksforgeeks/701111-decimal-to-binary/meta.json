@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "701111",
+  "slug": "decimal-to-binary",
+  "title": "Decimal to Binary",
+  "url": "https://www.geeksforgeeks.org/problems/decimal-to-binary-1587115620/1",
+  "rating": null,
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Practice-Problems",
+      "slug": "practice-problems"
+    },
+    {
+      "name": "Bit Magic",
+      "slug": "bit-magic"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1778778780111,
+    "solvedAt": "2026-05-14T17:13:00Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1778778780111,
+      "solvedAt": "2026-05-14T17:13:00Z"
+    }
+  ]
+}

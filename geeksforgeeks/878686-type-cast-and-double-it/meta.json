@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "878686",
+  "slug": "type-cast-and-double-it",
+  "title": "Type Cast And Double It",
+  "url": "https://www.geeksforgeeks.org/problems/typecast-and-double-it--153103/1",
+  "rating": null,
+  "difficulty": "Basic",
+  "topics": [
+    {
+      "name": "CPP",
+      "slug": "cpp"
+    },
+    {
+      "name": "Java",
+      "slug": "java"
+    },
+    {
+      "name": "python",
+      "slug": "python"
+    },
+    {
+      "name": "JavaScript",
+      "slug": "javascript"
+    },
+    {
+      "name": "C#",
+      "slug": "c"
+    }
+  ],
+  "file": "solution.py",
+  "latest": {
+    "id": 1779365433686,
+    "solvedAt": "2026-05-21T12:10:33Z",
+    "lang": "python3",
+    "langName": "Python",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1779365433686,
+      "solvedAt": "2026-05-21T12:10:33Z"
+    }
+  ]
+}

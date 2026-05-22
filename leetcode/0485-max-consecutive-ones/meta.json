@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 485,
+  "slug": "max-consecutive-ones",
+  "title": "Max Consecutive Ones",
+  "url": "https://leetcode.com/problems/max-consecutive-ones/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "acceptance": 66.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2010208654,
+    "solvedAt": "2026-05-22T19:21:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "50.3 MB",
+    "memoryBytes": 50264000,
+    "memoryBeats": 18.11
+  },
+  "solves": [
+    {
+      "id": 1967221553,
+      "solvedAt": "2026-04-02T21:59:49Z"
+    },
+    {
+      "id": 2005771249,
+      "solvedAt": "2026-05-17T17:49:38Z"
+    },
+    {
+      "id": 2005772439,
+      "solvedAt": "2026-05-17T17:51:09Z"
+    },
+    {
+      "id": 2010208654,
+      "solvedAt": "2026-05-22T19:21:16Z"
+    }
+  ]
+}

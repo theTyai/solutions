@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "DOLL",
+  "contest": "PRACTICE",
+  "slug": "red-light-green-light",
+  "title": "Red Light, Green Light",
+  "url": "https://www.codechef.com/problems/DOLL",
+  "rating": 984,
+  "topics": [
+    {
+      "name": "1D Arrays",
+      "slug": "1d-arrays"
+    },
+    {
+      "name": "ad-hoc",
+      "slug": "ad-hoc"
+    },
+    {
+      "name": "Observation",
+      "slug": "observation"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    },
+    {
+      "name": "Constructive",
+      "slug": "constructive"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1284122074,
+    "solvedAt": "2026-06-01T11:46:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.18 s",
+    "runtimeMs": 180,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1284122074,
+      "solvedAt": "2026-06-01T11:46:00Z"
+    }
+  ]
+}

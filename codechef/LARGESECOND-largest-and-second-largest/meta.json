@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LARGESECOND",
+  "contest": "PRACTICE",
+  "slug": "largest-and-second-largest",
+  "title": "Largest and Second Largest",
+  "url": "https://www.codechef.com/problems/LARGESECOND",
+  "rating": 928,
+  "topics": [
+    {
+      "name": "Loops",
+      "slug": "loops"
+    },
+    {
+      "name": "Arrays using C++",
+      "slug": "arrays-using-c"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "CPP",
+      "slug": "cpp"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1284116403,
+    "solvedAt": "2026-06-01T11:21:00Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.02 s",
+    "runtimeMs": 20,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1284116403,
+      "solvedAt": "2026-06-01T11:21:00Z"
+    }
+  ]
+}

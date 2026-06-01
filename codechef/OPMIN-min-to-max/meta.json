@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "OPMIN",
+  "contest": "PRACTICE",
+  "slug": "min-to-max",
+  "title": "MIN To MAX",
+  "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/OPMIN",
+  "rating": 838,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1284118320,
+    "solvedAt": "2026-06-01T11:29:18Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1284118320,
+      "solvedAt": "2026-06-01T11:29:00Z"
+    }
+  ]
+}

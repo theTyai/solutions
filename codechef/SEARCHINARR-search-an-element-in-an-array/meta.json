@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SEARCHINARR",
+  "contest": "PRACTICE",
+  "slug": "search-an-element-in-an-array",
+  "title": "Search an element in an array",
+  "url": "https://www.codechef.com/problems/SEARCHINARR",
+  "rating": 600,
+  "topics": [
+    {
+      "name": "Arrays using C++",
+      "slug": "arrays-using-c"
+    },
+    {
+      "name": "CPP",
+      "slug": "cpp"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1284115478,
+    "solvedAt": "2026-06-01T11:17:08Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1284115478,
+      "solvedAt": "2026-06-01T11:17:00Z"
+    }
+  ]
+}

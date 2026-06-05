@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "COMPRESSVD",
+  "contest": "PRACTICE",
+  "slug": "compress-the-video",
+  "title": "Compress the Video",
+  "url": "https://www.codechef.com/problems/COMPRESSVD",
+  "rating": 940,
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1284125978,
+    "solvedAt": "2026-06-01T12:04:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.03 s",
+    "runtimeMs": 30,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1284125978,
+      "solvedAt": "2026-06-01T12:04:00Z"
+    }
+  ]
+}

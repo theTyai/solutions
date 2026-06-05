@@ -27,19 +27,23 @@
   ],
   "file": "solution.cpp",
   "latest": {
-    "id": 1220832274,
-    "solvedAt": "2025-12-23T19:44:04Z",
+    "id": 1286197590,
+    "solvedAt": "2026-06-05T17:03:47Z",
     "lang": "cpp",
     "langName": "C++",
-    "runtime": "0.23 s",
-    "runtimeMs": 230,
-    "memory": "3.9M",
-    "memoryBytes": 4089446
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": "4.5M",
+    "memoryBytes": 4718592
   },
   "solves": [
     {
       "id": 1220832274,
       "solvedAt": "2025-12-23T19:44:00Z"
+    },
+    {
+      "id": 1286197590,
+      "solvedAt": "2026-06-05T17:03:00Z"
     }
   ]
 }

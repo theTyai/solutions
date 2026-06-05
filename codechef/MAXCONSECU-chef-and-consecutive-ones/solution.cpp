@@ -1,11 +1,14 @@
 int findMaxConsecutiveOnes(vector<int>& nums) {
-    int m=INT_MIN,c=0;
-    for(int x:nums)
-    {
-      if(x==1) c++;
-      else {m=max(c,m);c=0;}
+    int i=0, m=INT_MIN;
+    while(i<nums.size()){
+      if(nums[i]==1){
+        int c=0, r=i;
+        while(r<nums.size() && nums[r]==1) c++, r++;
+        m=max(m,c);
+        i=r;
+      }
+      else i++;
     }
-    m=max(c,m);
     return m;
     
 }

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SQUIDRULE",
+  "contest": "PRACTICE",
+  "slug": "the-squid-game",
+  "title": "The Squid Game",
+  "url": "https://www.codechef.com/problems/SQUIDRULE",
+  "rating": 970,
+  "topics": [
+    {
+      "name": "1D Arrays",
+      "slug": "1d-arrays"
+    },
+    {
+      "name": "ad-hoc",
+      "slug": "ad-hoc"
+    },
+    {
+      "name": "Observation",
+      "slug": "observation"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    },
+    {
+      "name": "Constructive",
+      "slug": "constructive"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1285835686,
+    "solvedAt": "2026-06-04T18:01:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.18 s",
+    "runtimeMs": 180,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1285835686,
+      "solvedAt": "2026-06-04T18:01:00Z"
+    }
+  ]
+}

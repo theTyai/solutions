@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "RATINGINPRAC",
+  "contest": "PRACTICE",
+  "slug": "difficulty-rating-order",
+  "title": "Difficulty Rating Order",
+  "url": "https://www.codechef.com/problems/RATINGINPRAC",
+  "rating": 740,
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1284126607,
+    "solvedAt": "2026-06-01T12:07:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1284126607,
+      "solvedAt": "2026-06-01T12:07:00Z"
+    }
+  ]
+}

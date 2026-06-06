@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "PASSWD",
+  "contest": "PRACTICE",
+  "slug": "password",
+  "title": "Password",
+  "url": "https://www.codechef.com/practice/course/strings/STRINGS/problems/PASSWD",
+  "rating": 1470,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1286556127,
+    "solvedAt": "2026-06-06T17:58:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.23 s",
+    "runtimeMs": 230,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1286556127,
+      "solvedAt": "2026-06-06T17:58:00Z"
+    }
+  ]
+}

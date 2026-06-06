@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LARGODDSTRIN",
+  "contest": "PRACTICE",
+  "slug": "largest-odd-substring",
+  "title": "Largest Odd Substring",
+  "url": "https://www.codechef.com/problems/LARGODDSTRIN",
+  "rating": 850,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1286555888,
+    "solvedAt": "2026-06-06T17:57:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1286555888,
+      "solvedAt": "2026-06-06T17:57:00Z"
+    }
+  ]
+}

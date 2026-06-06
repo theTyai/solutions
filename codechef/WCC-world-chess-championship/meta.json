@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "WCC",
+  "contest": "PRACTICE",
+  "slug": "world-chess-championship",
+  "title": "World Chess Championship",
+  "url": "https://www.codechef.com/problems/WCC",
+  "rating": 935,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1286555152,
+    "solvedAt": "2026-06-06T17:55:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1286555152,
+      "solvedAt": "2026-06-06T17:55:00Z"
+    }
+  ]
+}

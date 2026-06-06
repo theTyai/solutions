@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "DDMMORMMDD",
+  "contest": "PRACTICE",
+  "slug": "ddmm-or-mmdd",
+  "title": "DDMM or MMDD",
+  "url": "https://www.codechef.com/practice/course/strings/STRINGS/problems/DDMMORMMDD",
+  "rating": 992,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1286555323,
+    "solvedAt": "2026-06-06T17:56:10Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1286555323,
+      "solvedAt": "2026-06-06T17:56:00Z"
+    }
+  ]
+}

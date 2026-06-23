@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "JAPROJPR02",
+  "contest": "PRACTICE",
+  "slug": "get-a-random-number",
+  "title": "Get a random number",
+  "url": "https://www.codechef.com/practice/course/projects-java/JAPROJ01/problems/JAPROJPR02",
+  "rating": null,
+  "topics": [],
+  "file": "solution.java",
+  "latest": {
+    "id": 1293337654,
+    "solvedAt": "2026-06-23T03:18:24Z",
+    "lang": "java",
+    "langName": "Java",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "0M",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 1293337654,
+      "solvedAt": "2026-06-23T03:18:00Z"
+    }
+  ]
+}

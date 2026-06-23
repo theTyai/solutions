@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "JAPROJPR07",
+  "contest": "PRACTICE",
+  "slug": "display-initial-message",
+  "title": "Display initial message",
+  "url": "https://www.codechef.com/practice/course/projects-java/JAPROJ02/problems/JAPROJPR07",
+  "rating": null,
+  "topics": [],
+  "file": "solution.java",
+  "latest": {
+    "id": 1293343322,
+    "solvedAt": "2026-06-23T03:39:54Z",
+    "lang": "java",
+    "langName": "Java",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "0M",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 1293343322,
+      "solvedAt": "2026-06-23T03:39:00Z"
+    }
+  ]
+}

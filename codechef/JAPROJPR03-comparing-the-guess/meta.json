@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "JAPROJPR03",
+  "contest": "PRACTICE",
+  "slug": "comparing-the-guess",
+  "title": "Comparing the guess",
+  "url": "https://www.codechef.com/practice/course/projects-java/JAPROJ01/problems/JAPROJPR03",
+  "rating": null,
+  "topics": [],
+  "file": "solution.java",
+  "latest": {
+    "id": 1293339218,
+    "solvedAt": "2026-06-23T03:24:18Z",
+    "lang": "java",
+    "langName": "Java",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "0M",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 1293339218,
+      "solvedAt": "2026-06-23T03:24:00Z"
+    }
+  ]
+}

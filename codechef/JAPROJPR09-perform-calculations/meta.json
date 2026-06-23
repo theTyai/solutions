@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "JAPROJPR09",
+  "contest": "PRACTICE",
+  "slug": "perform-calculations",
+  "title": "Perform calculations",
+  "url": "https://www.codechef.com/practice/course/projects-java/JAPROJ02/problems/JAPROJPR09",
+  "rating": null,
+  "topics": [],
+  "file": "solution.java",
+  "latest": {
+    "id": 1293344700,
+    "solvedAt": "2026-06-23T03:44:26Z",
+    "lang": "java",
+    "langName": "Java",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "0M",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 1293344700,
+      "solvedAt": "2026-06-23T03:44:00Z"
+    }
+  ]
+}

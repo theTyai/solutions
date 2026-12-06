@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3884,
+  "slug": "first-matching-character-from-both-ends",
+  "title": "First Matching Character From Both Ends",
+  "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 86.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2209498888,
+    "solvedAt": "2026-12-04T17:11:20Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.7 MB",
+    "memoryBytes": 8696000,
+    "memoryBeats": 96.49
+  },
+  "solves": [
+    {
+      "id": 2209485483,
+      "solvedAt": "2026-12-04T16:53:01Z"
+    },
+    {
+      "id": 2209498888,
+      "solvedAt": "2026-12-04T17:11:20Z"
+    }
+  ]
+}

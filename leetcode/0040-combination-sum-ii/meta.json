@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 40,
+  "slug": "combination-sum-ii",
+  "title": "Combination Sum II",
+  "url": "https://leetcode.com/problems/combination-sum-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    }
+  ],
+  "acceptance": 60.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2211717016,
+    "solvedAt": "2026-12-07T17:26:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 47.64,
+    "memory": "13.8 MB",
+    "memoryBytes": 13836000,
+    "memoryBeats": 92.78
+  },
+  "solves": [
+    {
+      "id": 2211717016,
+      "solvedAt": "2026-12-07T17:26:03Z"
+    }
+  ]
+}

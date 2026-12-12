@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 152,
+  "slug": "maximum-product-subarray",
+  "title": "Maximum Product Subarray",
+  "url": "https://leetcode.com/problems/maximum-product-subarray/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "acceptance": 37.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2215336900,
+    "solvedAt": "2026-12-12T10:12:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 12.35,
+    "memory": "17.6 MB",
+    "memoryBytes": 17608000,
+    "memoryBeats": 85.89
+  },
+  "solves": [
+    {
+      "id": 2215336900,
+      "solvedAt": "2026-12-12T10:12:34Z"
+    }
+  ]
+}

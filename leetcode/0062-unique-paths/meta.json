@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 62,
+  "slug": "unique-paths",
+  "title": "Unique Paths",
+  "url": "https://leetcode.com/problems/unique-paths/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Combinatorics",
+      "slug": "combinatorics"
+    }
+  ],
+  "acceptance": 67.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2217531840,
+    "solvedAt": "2026-12-15T09:16:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "9.6 MB",
+    "memoryBytes": 9648000,
+    "memoryBeats": 10.85
+  },
+  "solves": [
+    {
+      "id": 2217516451,
+      "solvedAt": "2026-12-15T08:55:50Z"
+    },
+    {
+      "id": 2217531840,
+      "solvedAt": "2026-12-15T09:16:23Z"
+    }
+  ]
+}

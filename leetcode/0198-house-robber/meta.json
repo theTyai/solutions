@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 198,
+  "slug": "house-robber",
+  "title": "House Robber",
+  "url": "https://leetcode.com/problems/house-robber/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "acceptance": 53.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2217623363,
+    "solvedAt": "2026-12-15T11:42:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "10 MB",
+    "memoryBytes": 9980000,
+    "memoryBeats": 87.19
+  },
+  "solves": [
+    {
+      "id": 2217623363,
+      "solvedAt": "2026-12-15T11:42:16Z"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "number": 1,
+  "slug": "two-sum",
+  "title": "Two Sum",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "acceptance": 58.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2219184437,
+    "solvedAt": "2026-12-17T13:52:10Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 98.77,
+    "memory": "14.7 MB",
+    "memoryBytes": 14740000,
+    "memoryBeats": 54.93
+  },
+  "solves": [
+    {
+      "id": 1968031930,
+      "solvedAt": "2026-04-03T19:01:06Z"
+    },
+    {
+      "id": 1968032025,
+      "solvedAt": "2026-04-03T19:01:14Z"
+    },
+    {
+      "id": 1968223608,
+      "solvedAt": "2026-04-04T03:56:54Z"
+    },
+    {
+      "id": 2002011024,
+      "solvedAt": "2026-05-13T09:04:04Z"
+    },
+    {
+      "id": 2002011258,
+      "solvedAt": "2026-05-13T09:04:26Z"
+    },
+    {
+      "id": 2002012479,
+      "solvedAt": "2026-05-13T09:06:17Z"
+    },
+    {
+      "id": 2002017949,
+      "solvedAt": "2026-05-13T09:14:34Z"
+    },
+    {
+      "id": 2002019547,
+      "solvedAt": "2026-05-13T09:17:02Z"
+    },
+    {
+      "id": 2002024483,
+      "solvedAt": "2026-05-13T09:24:43Z"
+    },
+    {
+      "id": 2002056262,
+      "solvedAt": "2026-05-13T10:15:38Z"
+    },
+    {
+      "id": 2002066806,
+      "solvedAt": "2026-05-13T10:32:11Z"
+    },
+    {
+      "id": 2002066952,
+      "solvedAt": "2026-05-13T10:32:26Z"
+    },
+    {
+      "id": 2002068899,
+      "solvedAt": "2026-05-13T10:35:33Z"
+    },
+    {
+      "id": 2005774804,
+      "solvedAt": "2026-05-17T17:53:51Z"
+    },
+    {
+      "id": 2005779946,
+      "solvedAt": "2026-05-17T17:59:56Z"
+    },
+    {
+      "id": 2021727018,
+      "solvedAt": "2026-06-04T00:20:52Z"
+    },
+    {
+      "id": 2044968083,
+      "solvedAt": "2026-06-24T18:18:23Z"
+    },
+    {
+      "id": 2219184437,
+      "solvedAt": "2026-12-17T13:52:09Z"
+    }
+  ]
+}

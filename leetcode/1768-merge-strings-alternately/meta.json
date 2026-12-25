@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1768,
+  "slug": "merge-strings-alternately",
+  "title": "Merge Strings Alternately",
+  "url": "https://leetcode.com/problems/merge-strings-alternately/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 82.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2224379880,
+    "solvedAt": "2026-12-25T06:28:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 82.01,
+    "memory": "8.3 MB",
+    "memoryBytes": 8300000,
+    "memoryBeats": 89.86
+  },
+  "solves": [
+    {
+      "id": 2224379880,
+      "solvedAt": "2026-12-25T06:28:21Z"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 124,
+  "slug": "binary-tree-maximum-path-sum",
+  "title": "Binary Tree Maximum Path Sum",
+  "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    },
+    {
+      "name": "DP on Trees",
+      "slug": "dp-on-trees"
+    }
+  ],
+  "acceptance": 43.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2224768091,
+    "solvedAt": "2026-12-25T18:53:19Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "27.6 MB",
+    "memoryBytes": 27636000,
+    "memoryBeats": 96.83
+  },
+  "solves": [
+    {
+      "id": 2224768091,
+      "solvedAt": "2026-12-25T18:53:18Z"
+    }
+  ]
+}

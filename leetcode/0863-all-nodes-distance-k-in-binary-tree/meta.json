@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 863,
+  "slug": "all-nodes-distance-k-in-binary-tree",
+  "title": "All Nodes Distance K in Binary Tree",
+  "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 68.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2225402318,
+    "solvedAt": "2026-12-26T18:43:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "5 ms",
+    "runtimeMs": 5,
+    "runtimeBeats": 71.85,
+    "memory": "16.7 MB",
+    "memoryBytes": 16740000,
+    "memoryBeats": 5.33
+  },
+  "solves": [
+    {
+      "id": 2225402318,
+      "solvedAt": "2026-12-26T18:43:54Z"
+    }
+  ]
+}

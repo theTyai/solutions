@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 662,
+  "slug": "maximum-width-of-binary-tree",
+  "title": "Maximum Width of Binary Tree",
+  "url": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 46.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2225281999,
+    "solvedAt": "2026-12-26T15:39:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 39.83,
+    "memory": "19.6 MB",
+    "memoryBytes": 19572000,
+    "memoryBeats": 79.23
+  },
+  "solves": [
+    {
+      "id": 2225281999,
+      "solvedAt": "2026-12-26T15:39:38Z"
+    }
+  ]
+}

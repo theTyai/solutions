@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 987,
+  "slug": "vertical-order-traversal-of-a-binary-tree",
+  "title": "Vertical Order Traversal of a Binary Tree",
+  "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 55.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2225724388,
+    "solvedAt": "2026-12-27T06:42:46Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 88,
+    "memory": "15.8 MB",
+    "memoryBytes": 15804000,
+    "memoryBeats": 61.55
+  },
+  "solves": [
+    {
+      "id": 2225724388,
+      "solvedAt": "2026-12-27T06:42:45Z"
+    }
+  ]
+}

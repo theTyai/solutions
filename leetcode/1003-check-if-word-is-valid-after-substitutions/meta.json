@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1003,
+  "slug": "check-if-word-is-valid-after-substitutions",
+  "title": "Check If Word Is Valid After Substitutions",
+  "url": "https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    }
+  ],
+  "acceptance": 61.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2226136473,
+    "solvedAt": "2026-12-27T18:09:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "6 ms",
+    "runtimeMs": 6,
+    "runtimeBeats": 33.63,
+    "memory": "11.1 MB",
+    "memoryBytes": 11072000,
+    "memoryBeats": 31.87
+  },
+  "solves": [
+    {
+      "id": 2226136473,
+      "solvedAt": "2026-12-27T18:09:03Z"
+    }
+  ]
+}

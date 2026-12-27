@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 114,
+  "slug": "flatten-binary-tree-to-linked-list",
+  "title": "Flatten Binary Tree to Linked List",
+  "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 71.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2225794669,
+    "solvedAt": "2026-12-27T08:42:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "17.4 MB",
+    "memoryBytes": 17432000,
+    "memoryBeats": 53.95
+  },
+  "solves": [
+    {
+      "id": 2225794669,
+      "solvedAt": "2026-12-27T08:42:52Z"
+    }
+  ]
+}

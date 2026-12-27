@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1002,
+  "slug": "find-common-characters",
+  "title": "Find Common Characters",
+  "url": "https://leetcode.com/problems/find-common-characters/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 74.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2226121211,
+    "solvedAt": "2026-12-27T17:46:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "runtimeBeats": 5.36,
+    "memory": "14.4 MB",
+    "memoryBytes": 14388000,
+    "memoryBeats": 11.78
+  },
+  "solves": [
+    {
+      "id": 2226121211,
+      "solvedAt": "2026-12-27T17:46:16Z"
+    }
+  ]
+}

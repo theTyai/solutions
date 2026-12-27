@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 222,
+  "slug": "count-complete-tree-nodes",
+  "title": "Count Complete Tree Nodes",
+  "url": "https://leetcode.com/problems/count-complete-tree-nodes/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 71.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2225789732,
+    "solvedAt": "2026-12-27T08:33:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "31.4 MB",
+    "memoryBytes": 31372000,
+    "memoryBeats": 13.25
+  },
+  "solves": [
+    {
+      "id": 2225789732,
+      "solvedAt": "2026-12-27T08:33:15Z"
+    }
+  ]
+}

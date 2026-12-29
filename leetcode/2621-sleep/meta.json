@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "number": 2621,
+  "slug": "sleep",
+  "title": "Sleep",
+  "url": "https://leetcode.com/problems/sleep/",
+  "difficulty": "Easy",
+  "topics": [],
+  "acceptance": 87.2,
+  "file": "solution.js",
+  "latest": {
+    "id": 2227397395,
+    "solvedAt": "2026-12-29T12:38:32Z",
+    "lang": "javascript",
+    "langName": "JavaScript",
+    "runtime": "48 ms",
+    "runtimeMs": 48,
+    "runtimeBeats": 56.91,
+    "memory": "55.4 MB",
+    "memoryBytes": 55372000,
+    "memoryBeats": 71.84
+  },
+  "solves": [
+    {
+      "id": 2227397395,
+      "solvedAt": "2026-12-29T12:38:31Z"
+    }
+  ]
+}

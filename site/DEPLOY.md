@@ -1,6 +1,6 @@
 # Put this website online
 
-This is your portfolio website. It shows the solutions in the `leetcode`, `codeforces` and `codechef` folders of this repository, and it is a complete project of its own: it needs nothing from SolveCommit to run.
+This is your portfolio website. It shows the solutions in the platform folders of this repository, such as `leetcode` and `codeforces`, and it is a complete project of its own: it needs nothing from SolveCommit to run.
 
 ## With Vercel (free)
 

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "number": 2620,
+  "slug": "counter",
+  "title": "Counter",
+  "url": "https://leetcode.com/problems/counter/",
+  "difficulty": "Easy",
+  "topics": [],
+  "acceptance": 82.5,
+  "file": "solution.js",
+  "latest": {
+    "id": 2227360799,
+    "solvedAt": "2026-12-29T11:28:13Z",
+    "lang": "javascript",
+    "langName": "JavaScript",
+    "runtime": "51 ms",
+    "runtimeMs": 51,
+    "runtimeBeats": 28.16,
+    "memory": "56.1 MB",
+    "memoryBytes": 56096000,
+    "memoryBeats": 30.03
+  },
+  "solves": [
+    {
+      "id": 2227360799,
+      "solvedAt": "2026-12-29T11:28:12Z"
+    }
+  ]
+}

@@ -10,7 +10,7 @@ My accepted solutions, saved by SolveCommit.
 | [LeetCode](leetcode) | 358 |
 | [Codeforces](codeforces) | 117 |
 | [CodeChef](codechef) | 161 |
-| [CSES](cses) | 6 |
+| [CSES](cses) | 7 |
 | [GeeksforGeeks](geeksforgeeks) | 15 |
-| **Total** | **657** |
+| **Total** | **658** |
 <!-- solvecommit:end -->

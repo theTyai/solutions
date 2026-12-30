@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "cses",
+  "problem": "1641",
+  "slug": "sum-of-three-values",
+  "title": "Sum of Three Values",
+  "url": "https://cses.fi/problemset/task/1641",
+  "rating": null,
+  "topics": [
+    {
+      "name": "Sorting and Searching",
+      "slug": "sorting-and-searching"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 19740566,
+    "solvedAt": "2026-12-30T18:24:51Z",
+    "lang": "cpp",
+    "langName": "C++ (C++23)",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 19740566,
+      "solvedAt": "2026-12-30T18:24:51Z"
+    }
+  ]
+}

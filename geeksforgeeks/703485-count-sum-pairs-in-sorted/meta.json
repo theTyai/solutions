@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "703485",
+  "slug": "count-sum-pairs-in-sorted",
+  "title": "Count Sum Pairs in Sorted",
+  "url": "https://www.geeksforgeeks.org/problems/pair-with-given-sum-in-a-sorted-array4940/1",
+  "rating": null,
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "two-pointer-algorithm",
+      "slug": "two-pointer-algorithm"
+    },
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1798665704485,
+    "solvedAt": "2026-12-30T21:21:44Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1798665704485,
+      "solvedAt": "2026-12-30T21:21:44Z"
+    }
+  ]
+}

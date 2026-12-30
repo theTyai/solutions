@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2053,
+  "slug": "kth-distinct-string-in-an-array",
+  "title": "Kth Distinct String in an Array",
+  "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 83.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2228212958,
+    "solvedAt": "2026-12-30T14:13:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "8 ms",
+    "runtimeMs": 8,
+    "runtimeBeats": 47.13,
+    "memory": "18.4 MB",
+    "memoryBytes": 18360000,
+    "memoryBeats": 42.29
+  },
+  "solves": [
+    {
+      "id": 2228212958,
+      "solvedAt": "2026-12-30T14:13:22Z"
+    }
+  ]
+}

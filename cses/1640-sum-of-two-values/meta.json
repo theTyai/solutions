@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "cses",
+  "problem": "1640",
+  "slug": "sum-of-two-values",
+  "title": "Sum of Two Values",
+  "url": "https://cses.fi/problemset/task/1640",
+  "rating": null,
+  "topics": [
+    {
+      "name": "Sorting and Searching",
+      "slug": "sorting-and-searching"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 19739219,
+    "solvedAt": "2026-12-30T15:16:31Z",
+    "lang": "cpp",
+    "langName": "C++ (C++23)",
+    "runtime": "0.05 s",
+    "runtimeMs": 50,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 19739219,
+      "solvedAt": "2026-12-30T15:16:31Z"
+    }
+  ]
+}

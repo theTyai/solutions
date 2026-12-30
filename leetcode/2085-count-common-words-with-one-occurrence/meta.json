@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2085,
+  "slug": "count-common-words-with-one-occurrence",
+  "title": "Count Common Words With One Occurrence",
+  "url": "https://leetcode.com/problems/count-common-words-with-one-occurrence/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 74.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2228218476,
+    "solvedAt": "2026-12-30T14:21:29Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "17 ms",
+    "runtimeMs": 17,
+    "runtimeBeats": 33.48,
+    "memory": "23.6 MB",
+    "memoryBytes": 23616000,
+    "memoryBeats": 24.41
+  },
+  "solves": [
+    {
+      "id": 2228218476,
+      "solvedAt": "2026-12-30T14:21:28Z"
+    }
+  ]
+}

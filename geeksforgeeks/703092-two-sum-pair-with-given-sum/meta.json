@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "703092",
+  "slug": "two-sum-pair-with-given-sum",
+  "title": "Two Sum - Pair with Given Sum",
+  "url": "https://www.geeksforgeeks.org/problems/key-pair5616/1",
+  "rating": null,
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Hash",
+      "slug": "hash"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1798644521092,
+    "solvedAt": "2026-12-30T15:28:41Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1798644521092,
+      "solvedAt": "2026-12-30T15:28:41Z"
+    }
+  ]
+}

@@ -11,6 +11,6 @@ My accepted solutions, saved by SolveCommit.
 | [Codeforces](codeforces) | 117 |
 | [CodeChef](codechef) | 161 |
 | [CSES](cses) | 6 |
-| [GeeksforGeeks](geeksforgeeks) | 14 |
-| **Total** | **656** |
+| [GeeksforGeeks](geeksforgeeks) | 15 |
+| **Total** | **657** |
 <!-- solvecommit:end -->

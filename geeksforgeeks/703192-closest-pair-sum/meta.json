@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "geeksforgeeks",
+  "problem": "703192",
+  "slug": "closest-pair-sum",
+  "title": "Closest Pair Sum",
+  "url": "https://www.geeksforgeeks.org/problems/pair-in-array-whose-sum-is-closest-to-x1124/1",
+  "rating": null,
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "two-pointer-algorithm",
+      "slug": "two-pointer-algorithm"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1798722903192,
+    "solvedAt": "2026-12-31T13:15:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": null,
+    "runtimeMs": null,
+    "memory": null,
+    "memoryBytes": null
+  },
+  "solves": [
+    {
+      "id": 1798722903192,
+      "solvedAt": "2026-12-31T13:15:03Z"
+    }
+  ]
+}

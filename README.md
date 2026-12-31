@@ -11,8 +11,8 @@ My accepted solutions, saved by SolveCommit.
 | [Codeforces](codeforces) | 117 |
 | [CodeChef](codechef) | 161 |
 | [CSES](cses) | 7 |
-| [GeeksforGeeks](geeksforgeeks) | 16 |
-| **Total** | **660** |
+| [GeeksforGeeks](geeksforgeeks) | 17 |
+| **Total** | **661** |
 
 [See them on my portfolio](https://solutions-two-gamma.vercel.app/)
 <!-- solvecommit:end -->

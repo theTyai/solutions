@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1538C",
+  "contestId": 1538,
+  "index": "C",
+  "slug": "number-of-pairs",
+  "title": "Number of Pairs",
+  "url": "https://codeforces.com/problemset/problem/1538/C",
+  "rating": 1300,
+  "topics": [
+    {
+      "name": "binary search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "data structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    },
+    {
+      "name": "two pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 404206453,
+    "solvedAt": "2026-12-31T12:41:47Z",
+    "lang": "cpp",
+    "langName": "C++23 (GCC 14-64, msys2)",
+    "runtime": "78 ms",
+    "runtimeMs": 78,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 404206453,
+      "solvedAt": "2026-12-31T12:41:47Z"
+    }
+  ]
+}

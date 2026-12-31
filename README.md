@@ -8,11 +8,11 @@ My accepted solutions, saved by SolveCommit.
 | Platform | Solved |
 | :-- | --: |
 | [LeetCode](leetcode) | 359 |
-| [Codeforces](codeforces) | 117 |
+| [Codeforces](codeforces) | 118 |
 | [CodeChef](codechef) | 161 |
 | [CSES](cses) | 7 |
 | [GeeksforGeeks](geeksforgeeks) | 17 |
-| **Total** | **661** |
+| **Total** | **662** |
 
 [See them on my portfolio](https://solutions-two-gamma.vercel.app/)
 <!-- solvecommit:end -->

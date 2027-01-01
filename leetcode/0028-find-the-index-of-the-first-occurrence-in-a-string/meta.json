@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 28,
+  "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+  "title": "Find the Index of the First Occurrence in a String",
+  "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    },
+    {
+      "name": "Z Algorithm",
+      "slug": "z-algorithm"
+    },
+    {
+      "name": "Knuth–Morris–Pratt Algorithm",
+      "slug": "knuth-morris-pratt-algorithm"
+    },
+    {
+      "name": "Boyer–Moore String-Search Algorithm",
+      "slug": "boyer-moore-string-search-algorithm"
+    }
+  ],
+  "acceptance": 47.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2229703270,
+    "solvedAt": "2027-01-01T17:55:57Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "9.3 MB",
+    "memoryBytes": 9320000,
+    "memoryBeats": 11.47
+  },
+  "solves": [
+    {
+      "id": 2229703270,
+      "solvedAt": "2027-01-01T17:55:56Z"
+    }
+  ]
+}

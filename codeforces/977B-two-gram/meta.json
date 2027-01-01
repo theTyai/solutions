@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "977B",
+  "contestId": 977,
+  "index": "B",
+  "slug": "two-gram",
+  "title": "Two-gram",
+  "url": "https://codeforces.com/problemset/problem/977/B",
+  "rating": 900,
+  "topics": [
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "strings",
+      "slug": "strings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 404284659,
+    "solvedAt": "2027-01-01T14:27:15Z",
+    "lang": "cpp",
+    "langName": "C++23 (GCC 14-64, msys2)",
+    "runtime": "31 ms",
+    "runtimeMs": 31,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 404284659,
+      "solvedAt": "2027-01-01T14:27:15Z"
+    }
+  ]
+}

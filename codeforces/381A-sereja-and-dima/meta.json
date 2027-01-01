@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "381A",
+  "contestId": 381,
+  "index": "A",
+  "slug": "sereja-and-dima",
+  "title": "Sereja and Dima",
+  "url": "https://codeforces.com/problemset/problem/381/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "two pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 404283657,
+    "solvedAt": "2027-01-01T14:20:12Z",
+    "lang": "cpp",
+    "langName": "C++23 (GCC 14-64, msys2)",
+    "runtime": "31 ms",
+    "runtimeMs": 31,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 404283657,
+      "solvedAt": "2027-01-01T14:20:12Z"
+    }
+  ]
+}

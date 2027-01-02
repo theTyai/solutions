@@ -7,12 +7,12 @@ My accepted solutions, saved by SolveCommit.
 
 | Platform | Solved |
 | :-- | --: |
-| [LeetCode](leetcode) | 368 |
+| [LeetCode](leetcode) | 369 |
 | [Codeforces](codeforces) | 120 |
 | [CodeChef](codechef) | 161 |
 | [CSES](cses) | 7 |
 | [GeeksforGeeks](geeksforgeeks) | 17 |
-| **Total** | **673** |
+| **Total** | **674** |
 
 [See them on my portfolio](https://solutions-two-gamma.vercel.app/)
 <!-- solvecommit:end -->

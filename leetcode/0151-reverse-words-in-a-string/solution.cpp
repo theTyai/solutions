@@ -1,22 +1,23 @@
 class Solution {
 public:
     string reverseWords(string s) {
-        vector<string> words;
-        string w;
-
-        for(char c : s) {
-            if(c != ' ') w+=c;
-            else if(!w.empty()) {
-                words.push_back(w);
-                w.clear();
+        stack<string> st;
+        int i=0, n=s.length();
+        string t="";
+        while(i<n){
+            if(s[i]!=' ') t+=s[i];
+            else{
+                if(t!="") st.push(t), t="";
             }
+            i++;
         }
-        if(!w.empty()) words.push_back(w);
-        string ans;
-        for(int i=words.size()-1; i>=0; i--) {
-            ans+=words[i];
-            if(i) ans+=' ';
+        if(t!="") st.push(t);
+        s="";
+        while(!st.empty()){
+            s+=st.top();
+            st.pop();
+            if(!st.empty()) s+=' ';
         }
-        return ans;
+        return s;
     }
 };

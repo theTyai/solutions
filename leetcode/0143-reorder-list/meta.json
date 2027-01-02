@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 143,
+  "slug": "reorder-list",
+  "title": "Reorder List",
+  "url": "https://leetcode.com/problems/reorder-list/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 66.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2230152797,
+    "solvedAt": "2027-01-02T10:23:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "22.6 MB",
+    "memoryBytes": 22596000,
+    "memoryBeats": 96.54
+  },
+  "solves": [
+    {
+      "id": 2230152797,
+      "solvedAt": "2027-01-02T10:23:38Z"
+    }
+  ]
+}

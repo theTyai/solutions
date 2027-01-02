@@ -27,24 +27,28 @@
       "slug": "merge-sort"
     }
   ],
-  "acceptance": 65.8,
+  "acceptance": 65.9,
   "file": "solution.cpp",
   "latest": {
-    "id": 2007598039,
-    "solvedAt": "2026-05-19T19:03:22Z",
+    "id": 2230165321,
+    "solvedAt": "2027-01-02T10:45:02Z",
     "lang": "cpp",
     "langName": "C++",
     "runtime": "11 ms",
     "runtimeMs": 11,
-    "runtimeBeats": 90.2,
-    "memory": "57 MB",
-    "memoryBytes": 56964000,
-    "memoryBeats": 74.76
+    "runtimeBeats": 89.92,
+    "memory": "56.9 MB",
+    "memoryBytes": 56884000,
+    "memoryBeats": 83.85
   },
   "solves": [
     {
       "id": 2007598039,
       "solvedAt": "2026-05-19T19:03:21Z"
+    },
+    {
+      "id": 2230165321,
+      "solvedAt": "2027-01-02T10:45:01Z"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2785,
+  "slug": "sort-vowels-in-a-string",
+  "title": "Sort Vowels in a String",
+  "url": "https://leetcode.com/problems/sort-vowels-in-a-string/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 83.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2230278258,
+    "solvedAt": "2027-01-02T13:44:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "19 ms",
+    "runtimeMs": 19,
+    "runtimeBeats": 47.58,
+    "memory": "15.8 MB",
+    "memoryBytes": 15752000,
+    "memoryBeats": 66.92
+  },
+  "solves": [
+    {
+      "id": 2230278258,
+      "solvedAt": "2027-01-02T13:44:50Z"
+    }
+  ]
+}
